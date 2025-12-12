@@ -3,7 +3,9 @@
     margin: 0;
     font-family: roboto;
 }
-
+body{
+overflow-x:hidden;
+}
 .header {
     min-height: 100vh;
     min-width: 100%;
@@ -794,3 +796,4 @@ h3 {
     opacity: 0;
     animation: slideup 0.5s ease-out forwards;
 }
+
